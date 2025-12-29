@@ -1,0 +1,26 @@
+{
+   "name": "npm-modules-project",
+   "version": "1.0.0",
+   "description": "Демонстрация работы с npm модулями",
+   "main": "index.js",
+   "scripts": {
+      "start": "set NODE_ENV=development && nodemon index.js",
+      "build": "set NODE_ENV=production && node index.js",
+      "deploy": "set NODE_ENV=domain && node index.js",
+      "dev": "nodemon index.js",
+      "bcrypt-test": "node bcrypt-demo.js",
+      "test": "node index.js"
+   },
+   "keywords": [
+      "nodemon",
+      "bcrypt",
+      "dotenv"
+   ],
+   "author": "Ваше Имя",
+   "license": "ISC",
+   "dependencies": {
+      "bcrypt": "^5.1.1",
+      "dotenv": "^16.3.1",
+      "nodemon": "^3.1.11"
+   }
+}
